@@ -1,0 +1,3 @@
+/home/manhhai/Desktop/t/build/CMakeFiles/t.dir
+/home/manhhai/Desktop/t/build/CMakeFiles/edit_cache.dir
+/home/manhhai/Desktop/t/build/CMakeFiles/rebuild_cache.dir

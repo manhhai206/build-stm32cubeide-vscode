@@ -1,0 +1,40 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug STM32",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "openocd",
+            "serverpath": "/opt/openocd/bin/openocd",
+            "configFiles": [
+                "interface/stlink.cfg",
+                "target/stm32h7x.cfg"
+            ],
+            "executable": "${workspaceFolder}/build/t.elf",
+            "armToolchainPath": "/opt/gcc-arm-none-eabi-10.3-2021.10/bin",
+            "preLaunchTask": "Build",
+            "runToEntryPoint": "main",
+            "svdFile": "",
+            "showDevDebugOutput": "none"
+        },
+        {
+            "name": "Flash & Run STM32",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "openocd",
+            "serverpath": "/opt/openocd/bin/openocd",
+            "configFiles": [
+                "interface/stlink.cfg",
+                "target/stm32h7x.cfg"
+            ],
+            "executable": "${workspaceFolder}/build/t.elf",
+            "armToolchainPath": "/opt/gcc-arm-none-eabi-10.3-2021.10/bin",
+            "preLaunchTask": "Build",
+            "runToEntryPoint": "",
+            "svdFile": "",
+            "showDevDebugOutput": "none",
+            "postLaunchCommands": ["continue"]
+        }
+    ]
+}

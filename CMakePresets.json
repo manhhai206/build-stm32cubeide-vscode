@@ -1,0 +1,27 @@
+{
+    "version": 8,
+    "configurePresets": [
+        {
+            "name": "build stm32",
+            "displayName": "GCC 10.3.1 arm-none-eabi",
+            "description": "Using compilers: C = /opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-gcc, CXX = /opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-g++",
+            "binaryDir": "${sourceDir}/build",
+            "toolchainFile": "${sourceDir}/cmake/gcc-arm-none-eabi.cmake",
+            "cacheVariables": {
+                "CMAKE_INSTALL_PREFIX": "${sourceDir}/out/install/${presetName}",
+                "CMAKE_C_COMPILER": "/opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-gcc",
+                "CMAKE_CXX_COMPILER": "/opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-g++",
+                "CMAKE_ASM_COMPILER": "/opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-gcc",
+                "CMAKE_OBJCOPY": "/opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-objcopy",
+                "CMAKE_SIZE": "/opt/gcc-arm-none-eabi-10.3-2021.10/bin/arm-none-eabi-size",
+                "CMAKE_BUILD_TYPE": "Debug"
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "build stm32",
+            "configurePreset": "build stm32"
+        }
+    ]
+}
